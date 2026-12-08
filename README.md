@@ -8,7 +8,7 @@ Entry for the [One Packet, One Genius Upgrade](https://make.fun/c/u-bryanphan-on
 
 ## The sentence
 
-> Bloom the seasoning sachet in sizzling garlic oil until it crackles amber, then pour it back over the noodles so the broth smells roasted and tastes twice as deep.
+> Bloom the seasoning sachet in sizzling garlic oil until it crackles amber, then pour it over the noodles so the broth smells roasted and tastes twice as deep.
 
 The trick: bloom the seasoning in hot fat. Thirty seconds in sizzling garlic oil wakes up the spices in the packet's own sachet — it crackles, turns amber, smells roasted — and the broth it seasons tastes twice as deep. A chef's technique, done tonight with what's already in the packet.
 
